@@ -1,0 +1,31 @@
+body{
+    background-color:rgb(219, 219, 135);
+    color:black;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    padding-bottom: 300px;
+    h1 {
+        color: rgb(2, 58, 10);
+        padding-bottom: 500px;
+    }
+    
+}
+.container{
+    background-color: white;
+    padding: 50px;
+    padding-top: 10px;
+    border-radius: 10px;
+    width:300px;
+    position: fixed;
+    background-origin: padding-box;
+    h3 {
+        color: blue;
+        padding-left: 50px;
+    }
+    h2 {
+        color: rgb(8, 100, 46);
+        padding-left: 80px;
+    }
+
+}

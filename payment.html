@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Payment</title>
+  <link rel="stylesheet" href="payment.css">
+</head>
+<body>
+    <h1>Train Ticket Booking</h1>
+    
+     
+
+  <div class="container">
+    <h2>Payment</h2>
+    <p><strong>Route:</strong> From Cochin → Kannur</p>
+    <p><strong>Date:</strong> 20-08-2025</p>
+    <p><strong>Seats:</strong> 1A, 1B</p>
+    <p><strong>Fare:</strong> ₹1200</p>
+
+    <h3>Select Payment Method</h3>
+    <form>
+      <label><input type="radio" name="pay" required> UPI</label><br>
+      <label><input type="radio" name="pay"> Net Banking</label><br>
+      <label><input type="radio" name="pay"> Credit/Debit Card</label><br><br>
+
+      <button type="button" onclick="document.getElementById('thanks').style.display='block'">Pay</button>
+    </form>
+
+    <div id="thanks" style="display:none; margin-top:20px; padding:15px; background:#e6ffe6; border:1px solid #4CAF50; border-radius:8px;">
+      <h3>Thank you! Your booking is confirmed ✅</h3>
+    </div>
+  </div>
+
+  
+</body>
+</html>
